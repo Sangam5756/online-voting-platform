@@ -2,7 +2,7 @@ FROM tomcat:9.0-jdk21-openjdk
 
 RUN rm -rf /usr/local/tomcat/webapps/ROOT
 
-COPY ./onlinevotingplatform.war /usr/local/tomcat/webapps/
+COPY ./onlinevotingplatform.war /usr/local/tomcat/webapps
 
 EXPOSE 8080
 
